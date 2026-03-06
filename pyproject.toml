@@ -1,0 +1,14 @@
+[project]
+name = "llm"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "transformers",
+    "datasets",
+    "peft",
+    "trl",
+    "ipykernel>=7.2.0",
+    "jupyter",
+    "ipywidgets",
+]
