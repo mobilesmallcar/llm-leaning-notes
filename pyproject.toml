@@ -4,6 +4,8 @@ version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.12"
 dependencies = [
+    "torch",
+    "torchvision",
     "transformers",
     "datasets",
     "peft",
@@ -11,4 +13,16 @@ dependencies = [
     "ipykernel>=7.2.0",
     "jupyter",
     "ipywidgets",
+    "tiktoken>=0.12.0",
 ]
+# ──────────────────────────────────────────────
+# 显式定义 PyTorch 专用 index
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+# 强制 torch 和 torchvision 只走上面定义的 index
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+torchvision = { index = "pytorch-cu130" }
