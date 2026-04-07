@@ -2,18 +2,23 @@
 name = "llm"
 version = "0.1.0"
 description = "Add your description here"
-requires-python = ">=3.12"
+requires-python = "==3.12.12"
 dependencies = [
     "torch",
     "torchvision",
-    "transformers",
-    "datasets",
-    "peft",
-    "trl",
-    "ipykernel>=7.2.0",
-    "jupyter",
-    "ipywidgets",
-    "tiktoken>=0.12.0",
+    #    "ipykernel>=7.2.0",
+    #    "peft",
+    #    "trl",
+    #    "tiktoken>=0.12.0",
+    "transformers>=5.5.0",
+    "datasets>=4.8.4",
+    "jupyter>=1.1.1",
+    "ipywidgets>=8.1.8",
+    "modelscope>=1.35.3",
+    "tensorboard>=2.20.0",
+    "accelerate>=1.13.0",
+    "trl>=1.0.0",
+    "peft>=0.18.1",
 ]
 # ──────────────────────────────────────────────
 # 显式定义 PyTorch 专用 index
